@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>App luego de ajustes</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>CarView UX/UI prototipo</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CarView · Prototipo v3.3</title>
+</head>
+<body>
+<div class="stage">
+  <!-- ===== Intro izquierda ===== -->
+  <aside class="survey-intro" id="intro">
+    <header class="survey-header">
+      <h3>PROTOTIPO APP: CARVIEW</h3>
+      <p class="subhead">Carrera: <b>Business Technology Management</b> · Materia: <b>Digital Product Design and Development</b></p>
+      <p class="raffle">Nuestro objetivo: Hacer que tu primer o no primer compra de auto importado sea la mejor decision usando nuestra tecnologia de AI comparativa. </p>
+      <div class="instructions">
+        <div class="inst-left">
+          <h4>Instrucciones</h4>
+          <p><b>Compra tu primer auto importado con confianza.</b> Reunimos historial real de autos, precios y señales de riesgo con IA.</p>
+          <p><b>Toca / haz click</b> en opciones con <b>punto verde</b> pulsante.</p>
+          <p class="mini-note">Los demás abrirán una vista de demostración.</p>
+        </div>
+        <div class="inst-right">
+          <div class="hot-example" aria-hidden="true"></div>
+          <span class="inst-label">Ejemplo</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="intro-actions">
+      <button id="startProto" class="intro-start proto-hot">
+        <span class="hot-indicator" aria-hidden="true"></span>
+        Empezar
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===== Teléfono ===== -->
+  <div class="proto-wrap" id="protoWrap">
+    <!-- HOME -->
+    <div class="iphone" id="iphone-home">
+      <div class="iphone-notch"></div>
+
+      <div class="iphone-screen scrollable" id="homeScreen" tabindex="0" aria-label="Pantalla de inicio">
+        <div class="statusbar">
+          <span>9:41</span>
+          <div class="status-icons"><span class="ic">◬</span><span class="ic">▮▮▮▮</span><span class="ic">🔋</span></div>
+        </div>
+
+        <div class="app app-home">
+          <div class="appbar sticky">
+            <h1>Inicio</h1>
+            <div class="actions">
+              <button class="icon-btn" id="btnSearch" aria-label="Buscar" title="Buscar">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7" stroke="currentColor" fill="none" stroke-width="2"/>
+                  <line x1="16.5" y1="16.5" x2="22" y2="22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <section class="hero-card glossy">
+            <div class="hero-head">
+              <img id="carview-logo" src="https://raw.githubusercontent.com/bryanrigs93-art/Carview-/main/Logocarview.png" alt="CarView">
+              <div class="hero-ctas">
+                <button class="cta-hero" id="btnHero">Aprender más</button>
+                <button class="dot-menu" id="heroMenu" aria-label="Más opciones" title="Más">
+                  <span></span><span></span><span></span>
+                </button>
+              </div>
+            </div>
+            <h2>Compra segura de<br>autos usados</h2>
+          </section>
+
+          <!-- Filtros / Orden / Favoritos (Favoritos debajo de Ordenar) -->
+          <section class="filters" id="filters">
+            <div class="filter-pills" role="group" aria-label="Filtrar por año">
+              <button class="pill is-active" data-year="all">Todos</button>
+              <button class="pill" data-year="2020">2020</button>
+              <button class="pill" data-year="2018">2018</button>
+            </div>
+
+            <div class="sort-wrap">
+              <label class="sr-only" for="sortBy">Ordenar</label>
+              <select id="sortBy" class="sort">
+                <option value="none">Ordenar…</option>
+                <option value="price-asc">Precio ↑</option>
+                <option value="price-desc">Precio ↓</option>
+                <option value="km-asc">KM ↑</option>
+                <option value="km-desc">KM ↓</option>
+              </select>
+
+              <!-- SIEMPRE debajo del select -->
+              <button id="openFavs" class="pill favs-btn" aria-label="Ver favoritos">
+                <svg viewBox="0 0 24 24" class="heart" aria-hidden="true">
+                  <path d="M12 21s-7-4.4-9.5-8.2C-0.5 8.6 1.7 4 6 4c2.1 0 3.2 1.1 4 2 0.8-0.9 1.9-2 4-2 4.3 0 6.5 4.6 3.5 8.8C19 16.6 12 21 12 21z" fill="currentColor"/>
+                </svg>
+                Favoritos <span class="favs-count" id="favsCount">0</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="cards" id="cards">
+            <!-- Corolla -->
+            <article class="card js-open-detail"
+                     data-id="corolla2020"
+                     data-title="Toyota Corolla 2020"
+                     data-price="$17,500"
+                     data-location="San Salvador"
+                     data-km="500 km"
+                     data-year="2020">
+              <div class="thumb">
+                <img src="https://raw.githubusercontent.com/bryanrigs93-art/Carview-/main/2020-Toyota-Corolla-Sedan-launched-in-Australia_Exterior-9.jpg" alt="Toyota Corolla 2020">
+                <button class="fav-toggle" type="button" aria-label="Agregar a favoritos" title="Favorito">♡</button>
+                <label class="select-box" title="Seleccionar para comparar">
+                  <input type="checkbox" class="car-select">
+                </label>
+              </div>
+              <div class="card-body">
+                <h3>Toyota Corolla 2020</h3>
+                <p class="price">$17,500</p>
+                <p class="place">San Salvador</p>
+              </div>
+            </article>
+
+            <!-- Elantra -->
+            <article class="card js-open-detail"
+                     data-id="elantra2018"
+                     data-title="Hyundai Elantra 2018"
+                     data-price="$13,200"
+                     data-location="San Salvador"
+                     data-km="145,000 km"
+                     data-year="2018">
+              <div class="thumb">
+                <img src="https://raw.githubusercontent.com/bryanrigs93-art/Carview-/main/hyunday%20elantra.avif" alt="Hyundai Elantra 2018">
+                <button class="fav-toggle" type="button" aria-label="Agregar a favoritos" title="Favorito">♡</button>
+                <label class="select-box" title="Seleccionar para comparar">
+                  <input type="checkbox" class="car-select">
+                </label>
+              </div>
+              <div class="card-body">
+                <h3>Hyundai Elantra 2018</h3>
+                <p class="price">$13,200</p>
+                <p class="place">San Salvador</p>
+              </div>
+            </article>
+          </section>
+
+          <section class="ai-cta">
+            <button class="ai-btn proto-hot" id="btnCompare" aria-live="polite">
+              <span class="hot-indicator" aria-hidden="true"></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M10 8h10M4 16h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <span id="compareLabel">IA: Comparar (demo)</span>
+            </button>
+            <div class="hint" id="compareHint" aria-live="polite" hidden></div>
+          </section>
+
+          <!-- Acciones rápidas: solo Verificados -->
+          <section class="quick-actions">
+            <button class="qa verify" id="qaVerified">
+              <div class="qa-left">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6l-11 11-5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Verificados</span>
+              </div>
+              <svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            </button>
+          </section>
+
+          <nav class="tabbar">
+            <button class="active" data-tab="home">
+              <svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="currentColor"/></svg>
+            <span>Inicio</span></button>
+            <button data-tab="buscar" id="tabBuscar">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="currentColor"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Buscar</span></button>
+            <button data-tab="publicar" id="tabPublicar">
+              <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>Publicar</span></button>
+            <button data-tab="perfil" id="tabPerfil">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4 21a8 8 0 0 1 16 0" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            <span>Perfil</span></button>
+          </nav>
+        </div>
+
+        <!-- Burbuja de ayuda -->
+        <button class="help-bubble" id="helpBubbleHome" aria-label="Ayuda">¿Necesitas ayuda?</button>
+
+        <!-- Controles scroll internos -->
+        <div class="scroll-controls">
+          <button class="scroll-btn up" id="scrollUp" aria-label="Subir">▲</button>
+          <button class="scroll-btn down" id="scrollDown" aria-label="Bajar">▼</button>
+        </div>
+      </div>
+      <div class="iphone-homebar"></div>
+    </div>
+
+    <!-- DETALLE -->
+    <div class="iphone detail hidden" id="iphone-detail">
+      <div class="iphone-notch"></div>
+      <div class="iphone-screen scrollable" id="detailScreen" tabindex="0" aria-label="Pantalla de detalle">
+        <div class="statusbar">
+          <span>9:41</span>
+          <div class="status-icons"><span class="ic">◬</span><span class="ic">▮▮▮▮</span><span class="ic">🔋</span></div>
+        </div>
+
+        <button class="back-fab" id="backBtn" aria-label="Regresar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19 8 12l7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>
+          <span class="back-label">Regresar</span>
+        </button>
+
+        <div class="app app-detail">
+          <div class="detail-hero glossy">
+            <img id="d-img" src="" alt="Foto vehículo">
+            <button class="photos-btn" id="btnPhotos" aria-label="Ver más fotos">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h4l2-2h4l2 2h4v10H4z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" fill="currentColor"/></svg>
+              <span>Ver más fotos</span>
+            </button>
+          </div>
+
+          <div class="row between center">
+            <h1 class="title" id="d-title">—</h1>
+            <span class="badge">Verificado</span>
+          </div>
+
+          <div class="meta"><span class="price" id="d-price">—</span><span class="dot"></span><span id="d-location">—</span></div>
+          <div class="meta"><span class="dot"></span><span id="d-km">—</span></div>
+
+          <div class="list">
+            <button class="list-item" id="btnAdvanced"><span>Filtros avanzados</span><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+            <button class="list-item proto-hot" id="btnHistory">
+              <span class="hot-indicator" aria-hidden="true"></span>
+              <span>Historial del vehículo</span>
+              <svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            </button>
+            <button class="list-item" id="btnSeal"><span>Sello de verificación</span><svg class="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+          </div>
+
+          <button class="cta" id="btnBuy">Iniciar proceso de compra</button>
+        </div>
+
+        <button class="help-bubble" id="helpBubbleDetail" aria-label="Ayuda">¿Necesitas ayuda?</button>
+
+        <div class="scroll-controls">
+          <button class="scroll-btn up" id="scrollUpDetail" aria-label="Subir">▲</button>
+          <button class="scroll-btn down" id="scrollDownDetail" aria-label="Bajar">▼</button>
+        </div>
+      </div>
+      <div class="iphone-homebar"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Modales -->
+<div id="modalRoot" aria-live="polite"></div>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
